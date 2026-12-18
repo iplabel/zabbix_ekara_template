@@ -1,5 +1,5 @@
 zabbix_export:
-  version: '6.4'
+  version: '7.0'
   template_groups:
     -
       uuid: a571c0d144b14fd4a87a9d9b2aa9fcd6
@@ -10,11 +10,17 @@ zabbix_export:
       template: 'Ekara Template'
       name: 'Ekara Template'
       description: |
-        This is the template to monitor Ekara metrics into Zabbix.
+        Version V26.11 by ip-label part of ITRS
 
-        Suggestions are welcome.
+        Ekara is a fully hybrid platform, capable of monitoring 100% of existing applications and ensuring the availability and performance of your environment (intranet and internet)
 
-        Good luck :)
+        The template is designed to interface to display in customized dashboards :
+
+        - Scenarios statuses,
+
+        - Trigger problem event based on scenario status,
+
+        - Get observability KPIs (performance and availability)
       groups:
         -
           name: Templates/Applications
